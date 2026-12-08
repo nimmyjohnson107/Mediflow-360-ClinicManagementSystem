@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Lab Technician Dashboard | MediFlow 360</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+
+<body>
+    <div class="app">
+        <aside class="sidebar"><a class="brand" href="../index.html"><b class="mark">M</b>MediFlow <em>360</em></a>
+            <p class="side-label">WORKSPACE</p>
+            <nav class="side-nav"><a class="active" href="dashboard.html">Dashboard</a><a class=""
+                    href="lab-requests.html">Lab requests</a><a class="" href="test-results.html">Test results</a></nav>
+            <button class="logout" onclick="logout()">↪ Log out</button>
+        </aside>
+        <main class="main">
+            <header class="topbar">
+                <h2>Lab Technician workspace</h2><span>Lab Technician · MediFlow user</span>
+            </header>
+            <section class="content">
+                <div class="heading">
+                    <h1>Good day, Lab Technician</h1>
+                    <p>Your clinic workspace overview and quick access.</p>
+                </div>
+                <div class="stats">
+                    <article class="stat"><small>New requests</small><strong>09</strong><span>Demo overview</span>
+                    </article>
+                    <article class="stat"><small>Tests in progress</small><strong>05</strong><span>Demo overview</span>
+                    </article>
+                    <article class="stat"><small>Results completed</small><strong>18</strong><span>Demo overview</span>
+                    </article>
+                    <article class="stat"><small>Reports to review</small><strong>02</strong><span>Demo overview</span>
+                    </article>
+                </div>
+                <div class="columns">
+                    <section class="panel">
+                        <h3>Quick access</h3>
+                        <div class="quick"><a href="lab-requests.html">↗ &nbsp;Lab requests</a><a
+                                href="test-results.html">↗ &nbsp;Test results</a></div>
+                    </section>
+                    <section class="panel">
+                        <h3>Workspace note</h3>
+                        <p class="muted">This frontend demo uses sample dashboard figures. Explore your role's modules
+                            using the navigation.</p>
+                        <div class="notice">Do not enter real patient information in this demo.</div>
+                    </section>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="../js/common.js"></script>
+    <script>requireRole("Lab Technician")</script>
+</body>
+
+</html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Lab requests | MediFlow 360</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+
+<body>
+    <div class="app">
+        <aside class="sidebar"><a class="brand" href="../index.html"><b class="mark">M</b>MediFlow <em>360</em></a>
+            <p class="side-label">WORKSPACE</p>
+            <nav class="side-nav"><a class="" href="dashboard.html">Dashboard</a><a class="active"
+                    href="lab-requests.html">Lab requests</a><a class="" href="test-results.html">Test results</a></nav>
+            <button class="logout" onclick="logout()">↪ Log out</button>
+        </aside>
+        <main class="main">
+            <header class="topbar">
+                <h2>Lab Technician workspace</h2><span>Lab Technician · MediFlow user</span>
+            </header>
+            <section class="content">
+                <div class="heading">
+                    <h1>Lab requests</h1>
+                    <p>Manage lab requests records in this demo workspace.</p>
+                </div>
+                <section class="module">
+                    <h3>Add Lab request</h3>
+                    <form id="recordForm">
+                        <div class="form-grid">
+                            <div><label class="field-label" for="f0">Patient name</label><input class="field" id="f0"
+                                    required placeholder="Enter patient name"></div>
+                            <div><label class="field-label" for="f1">Test name</label><input class="field" id="f1"
+                                    required placeholder="Enter test name"></div>
+                            <div><label class="field-label" for="f2">Requested date</label><input class="field" id="f2"
+                                    required placeholder="Enter requested date"></div>
+                            <div><label class="field-label" for="f3">Priority</label><input class="field" id="f3"
+                                    required placeholder="Enter priority"></div>
+                        </div>
+                        <div class="actions"><button class="btn" type="submit">Save Lab request</button><button
+                                class="secondary" type="reset">Clear</button></div>
+                    </form>
+                </section>
+                <div class="toolbar"><input class="field" id="search" placeholder="Search records"><button
+                        class="secondary" id="clear" type="button">Clear search</button></div>
+                <div class="table-wrap">
+                    <table class="data">
+                        <thead>
+                            <tr>
+                                <th>Patient name</th>
+                                <th>Test name</th>
+                                <th>Requested date</th>
+                                <th>Priority</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="records"></tbody>
+                    </table>
+                </div>
+                <p class="muted">Records are stored in this browser only. Use fictional demo data.</p>
+            </section>
+        </main>
+    </div>
+    <script src="../js/common.js"></script>
+    <script>requireRole("Lab Technician")</script>
+    <script src="../js/module.js"></script>
+    <script>initModule({key: "labRequests", fields: ['Patient name', 'Test name', 'Requested date', 'Priority']})</script>
+</body>
+
+</html>

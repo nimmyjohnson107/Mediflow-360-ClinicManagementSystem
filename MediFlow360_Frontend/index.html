@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MediFlow 360 clinic management frontend">
+  <title>MediFlow 360 | Clinic Management</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="toast" class="toast" role="status"></div>
+
+<!-- Public landing page -->
+<div id="landingView">
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-mark">✚</span><span>MediFlow <b>360</b><small>CLINIC MANAGEMENT SYSTEM</small></span></a>
+    <nav><a href="#about">About</a><a href="#modules">Modules</a><a href="#contact">Contact</a></nav>
+    <button class="btn btn-primary" id="landingLogin">Access your account <span>↗</span></button>
+  </header>
+  <main>
+    <section class="landing-hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i> YOUR CLINIC. BETTER CONNECTED.</span>
+        <h1>Healthcare management,<br><em>made simpler.</em></h1>
+        <p>Bring your clinic's everyday operations together. Manage patients, appointments, consultations, laboratory services and pharmacy activities through one connected platform.</p>
+        <div class="hero-actions"><button class="btn btn-primary btn-lg" id="heroLogin">Access your account <span>→</span></button><a class="text-link" href="#modules">Explore modules ↗</a></div>
+        <div class="hero-proof"><span class="proof-icon">✓</span><span>One connected workspace for your entire clinic team</span></div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=1200&q=85" alt="Doctor in a clinical setting">
+        <div class="floating-card"><span class="float-icon">✚</span><div><b>Connected Care</b><small>Organised clinic operations</small></div><span class="live-dot"></span></div>
+        <div class="visual-tag">CARE THAT WORKS TOGETHER</div>
+      </div>
+    </section>
+    <section class="about-section" id="about">
+      <div class="about-photo"><img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1000&q=85" alt="Modern healthcare facility"><span class="photo-label">A smarter way to manage care</span></div>
+      <div class="about-copy"><span class="eyebrow">ABOUT MEDIFLOW 360</span><h2>Every part of your clinic, working together.</h2><p>MediFlow 360 is a clinic management frontend concept designed to simplify and coordinate healthcare workflows. It brings patient information, appointments, consultations, laboratory requests and pharmacy activities into one organised workspace.</p><p class="muted-note">This demonstration stores sample records in your browser. It is not connected to a live hospital database.</p><a class="text-link" href="#modules">Explore our platform →</a></div>
+    </section>
+    <section class="module-intro" id="modules"><span class="eyebrow">THE PLATFORM</span><h2>Explore our modules</h2><p>Purpose-built workspaces for every clinic team.</p>
+      <div class="public-modules">
+        <article><span>♙</span><h3>Patient Management</h3><p>Register patients and organise profiles.</p></article>
+        <article><span>▦</span><h3>Appointment Management</h3><p>Coordinate bookings and schedules.</p></article>
+        <article><span>✚</span><h3>Consultation Management</h3><p>Document diagnoses and care notes.</p></article>
+        <article><span>⚗</span><h3>Laboratory Management</h3><p>Track test requests and results.</p></article>
+        <article><span>◇</span><h3>Pharmacy Management</h3><p>Manage prescriptions and medicine stock.</p></article>
+      </div>
+    </section>
+    <section class="contact-banner" id="contact"><div><span class="eyebrow light">LET'S CONNECT</span><h2>Make clinic operations work better.</h2><p>Sign in to explore the MediFlow 360 demonstration workspace.</p></div><button class="btn btn-white" id="contactLogin">Enter MediFlow 360 →</button></section>
+  </main>
+  <footer class="landing-footer"><a class="brand brand-light" href="#home"><span class="brand-mark">✚</span><span>MediFlow <b>360</b><small>CLINIC MANAGEMENT SYSTEM</small></span></a><p>Connected workflows. Organised healthcare.</p><small>© 2026 MediFlow 360. All rights reserved.</small></footer>
+</div>
+
+<!-- Login -->
+<section id="loginView" class="login-screen hidden">
+  <button class="back-home" id="backHome">← Back to homepage</button>
+  <div class="login-card">
+    <a class="brand login-brand"><span class="brand-mark">✚</span><span>MediFlow <b>360</b><small>CLINIC MANAGEMENT SYSTEM</small></span></a>
+    <span class="eyebrow">WELCOME BACK</span><h1>Sign in to your workspace</h1><p class="login-sub">Choose a role to preview its dashboard. Demo mode requires no password.</p>
+    <form id="loginForm">
+      <label for="userName">Your name</label><input id="userName" placeholder="e.g. Alex Johnson" required>
+      <label for="userRole">Select your role</label>
+      <select id="userRole" required><option value="">Choose a workspace</option><option>Doctor</option><option>Receptionist</option><option>Lab Technician</option><option>Pharmacist</option></select>
+      <button class="btn btn-primary btn-full" type="submit">Continue to dashboard →</button>
+    </form>
+    <div class="demo-note"><span>ⓘ</span> Frontend demo: sample data is saved locally in this browser.</div>
+  </div>
+</section>
+
+<!-- Application shell -->
+<div id="appView" class="app-shell hidden">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand sidebar-brand" href="#"><span class="brand-mark">✚</span><span>MediFlow <b>360</b><small>CLINIC MANAGEMENT</small></span></a>
+    <div class="workspace-label">WORKSPACE</div>
+    <div class="side-nav" id="sideNav"></div>
+    <div class="sidebar-bottom"><div class="help-card"><span>✦</span><b>Need assistance?</b><small>Manage your clinic with confidence.</small></div><button class="side-logout" id="logoutBtn">↪ <span>Sign out</span></button></div>
+  </aside>
+  <div class="main-area">
+    <header class="app-topbar"><button class="mobile-menu" id="mobileMenu">☰</button><div class="breadcrumb">Workspace <span>/</span> <b id="currentCrumb">Overview</b></div><div class="top-actions"><span class="today-date" id="todayDate"></span><button class="icon-btn" id="notificationBtn" title="Notifications">♧<i></i></button><div class="user-chip"><div class="avatar" id="userAvatar">U</div><div><b id="topUser">User</b><small id="topRole">Role</small></div></div></div></header>
+    <main class="dashboard-content" id="dashboardContent"></main>
+  </div>
+</div>
+
+<dialog id="recordDialog" class="record-dialog"><form method="dialog" id="recordForm"><div class="dialog-head"><div><span class="eyebrow">MEDIFLOW 360</span><h2 id="dialogTitle">Add record</h2></div><button class="icon-btn" value="cancel" aria-label="Close">×</button></div><div id="dialogFields" class="dialog-fields"></div><div class="dialog-actions"><button class="btn btn-outline" value="cancel">Cancel</button><button class="btn btn-primary" id="saveRecord" value="default">Save record</button></div></form></dialog>
+<script src="js/app.js"></script>
+</body></html>

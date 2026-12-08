@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Appointments | MediFlow 360</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+
+<body>
+    <div class="app">
+        <aside class="sidebar"><a class="brand" href="../index.html"><b class="mark">M</b>MediFlow <em>360</em></a>
+            <p class="side-label">WORKSPACE</p>
+            <nav class="side-nav"><a class="" href="dashboard.html">Dashboard</a><a class=""
+                    href="patients.html">Patients</a><a class="active" href="appointments.html">Appointments</a><a
+                    class="" href="consultations.html">Consultations</a><a class=""
+                    href="prescriptions.html">Prescriptions</a></nav><button class="logout" onclick="logout()">↪ Log
+                out</button>
+        </aside>
+        <main class="main">
+            <header class="topbar">
+                <h2>Doctor workspace</h2><span>Doctor · MediFlow user</span>
+            </header>
+            <section class="content">
+                <div class="heading">
+                    <h1>Appointments</h1>
+                    <p>Manage appointments records in this demo workspace.</p>
+                </div>
+                <section class="module">
+                    <h3>Add Appointment</h3>
+                    <form id="recordForm">
+                        <div class="form-grid">
+                            <div><label class="field-label" for="f0">Patient name</label><input class="field" id="f0"
+                                    required placeholder="Enter patient name"></div>
+                            <div><label class="field-label" for="f1">Date</label><input class="field" id="f1" required
+                                    placeholder="Enter date"></div>
+                            <div><label class="field-label" for="f2">Time</label><input class="field" id="f2" required
+                                    placeholder="Enter time"></div>
+                            <div><label class="field-label" for="f3">Reason</label><input class="field" id="f3" required
+                                    placeholder="Enter reason"></div>
+                        </div>
+                        <div class="actions"><button class="btn" type="submit">Save Appointment</button><button
+                                class="secondary" type="reset">Clear</button></div>
+                    </form>
+                </section>
+                <div class="toolbar"><input class="field" id="search" placeholder="Search records"><button
+                        class="secondary" id="clear" type="button">Clear search</button></div>
+                <div class="table-wrap">
+                    <table class="data">
+                        <thead>
+                            <tr>
+                                <th>Patient name</th>
+                                <th>Date</th>
+                                <th>Time</th>
+                                <th>Reason</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="records"></tbody>
+                    </table>
+                </div>
+                <p class="muted">Records are stored in this browser only. Use fictional demo data.</p>
+            </section>
+        </main>
+    </div>
+    <script src="../js/common.js"></script>
+    <script>requireRole("Doctor")</script>
+    <script src="../js/module.js"></script>
+    <script>initModule({key: "appointments", fields: ['Patient name', 'Date', 'Time', 'Reason']})</script>
+</body>
+
+</html>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Pharmacist Dashboard | MediFlow 360</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+
+<body>
+    <div class="app">
+        <aside class="sidebar"><a class="brand" href="../index.html"><b class="mark">M</b>MediFlow <em>360</em></a>
+            <p class="side-label">WORKSPACE</p>
+            <nav class="side-nav"><a class="active" href="dashboard.html">Dashboard</a><a class=""
+                    href="prescriptions.html">Prescriptions</a><a class="" href="medicines.html">Medicine inventory</a>
+            </nav><button class="logout" onclick="logout()">↪ Log out</button>
+        </aside>
+        <main class="main">
+            <header class="topbar">
+                <h2>Pharmacist workspace</h2><span>Pharmacist · MediFlow user</span>
+            </header>
+            <section class="content">
+                <div class="heading">
+                    <h1>Good day, Pharmacist</h1>
+                    <p>Your clinic workspace overview and quick access.</p>
+                </div>
+                <div class="stats">
+                    <article class="stat"><small>Prescriptions today</small><strong>24</strong><span>Demo
+                            overview</span></article>
+                    <article class="stat"><small>Medicines listed</small><strong>156</strong><span>Demo overview</span>
+                    </article>
+                    <article class="stat"><small>Low-stock items</small><strong>07</strong><span>Demo overview</span>
+                    </article>
+                    <article class="stat"><small>Pending dispensing</small><strong>04</strong><span>Demo overview</span>
+                    </article>
+                </div>
+                <div class="columns">
+                    <section class="panel">
+                        <h3>Quick access</h3>
+                        <div class="quick"><a href="prescriptions.html">↗ &nbsp;Prescriptions</a><a
+                                href="medicines.html">↗ &nbsp;Medicine inventory</a></div>
+                    </section>
+                    <section class="panel">
+                        <h3>Workspace note</h3>
+                        <p class="muted">This frontend demo uses sample dashboard figures. Explore your role's modules
+                            using the navigation.</p>
+                        <div class="notice">Do not enter real patient information in this demo.</div>
+                    </section>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="../js/common.js"></script>
+    <script>requireRole("Pharmacist")</script>
+</body>
+
+</html>

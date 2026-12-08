@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Medicine inventory | MediFlow 360</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+
+<body>
+    <div class="app">
+        <aside class="sidebar"><a class="brand" href="../index.html"><b class="mark">M</b>MediFlow <em>360</em></a>
+            <p class="side-label">WORKSPACE</p>
+            <nav class="side-nav"><a class="" href="dashboard.html">Dashboard</a><a class=""
+                    href="prescriptions.html">Prescriptions</a><a class="active" href="medicines.html">Medicine
+                    inventory</a></nav><button class="logout" onclick="logout()">↪ Log out</button>
+        </aside>
+        <main class="main">
+            <header class="topbar">
+                <h2>Pharmacist workspace</h2><span>Pharmacist · MediFlow user</span>
+            </header>
+            <section class="content">
+                <div class="heading">
+                    <h1>Medicine inventory</h1>
+                    <p>Manage medicine inventory records in this demo workspace.</p>
+                </div>
+                <section class="module">
+                    <h3>Add Medicine</h3>
+                    <form id="recordForm">
+                        <div class="form-grid">
+                            <div><label class="field-label" for="f0">Medicine name</label><input class="field" id="f0"
+                                    required placeholder="Enter medicine name"></div>
+                            <div><label class="field-label" for="f1">Category</label><input class="field" id="f1"
+                                    required placeholder="Enter category"></div>
+                            <div><label class="field-label" for="f2">Quantity</label><input class="field" id="f2"
+                                    required placeholder="Enter quantity"></div>
+                            <div><label class="field-label" for="f3">Reorder level</label><input class="field" id="f3"
+                                    required placeholder="Enter reorder level"></div>
+                        </div>
+                        <div class="actions"><button class="btn" type="submit">Save Medicine</button><button
+                                class="secondary" type="reset">Clear</button></div>
+                    </form>
+                </section>
+                <div class="toolbar"><input class="field" id="search" placeholder="Search records"><button
+                        class="secondary" id="clear" type="button">Clear search</button></div>
+                <div class="table-wrap">
+                    <table class="data">
+                        <thead>
+                            <tr>
+                                <th>Medicine name</th>
+                                <th>Category</th>
+                                <th>Quantity</th>
+                                <th>Reorder level</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="records"></tbody>
+                    </table>
+                </div>
+                <p class="muted">Records are stored in this browser only. Use fictional demo data.</p>
+            </section>
+        </main>
+    </div>
+    <script src="../js/common.js"></script>
+    <script>requireRole("Pharmacist")</script>
+    <script src="../js/module.js"></script>
+    <script>initModule({key: "medicines", fields: ['Medicine name', 'Category', 'Quantity', 'Reorder level']})</script>
+</body>
+
+</html>

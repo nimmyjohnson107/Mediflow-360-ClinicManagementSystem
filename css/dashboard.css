@@ -1,0 +1,294 @@
+.app {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 235px 1fr
+}
+
+.sidebar {
+    background: #172b4d;
+    color: #dce5ef;
+    padding: 22px 15px;
+    display: flex;
+    flex-direction: column
+}
+
+.sidebar .brand {
+    color: white;
+    margin: 0 7px 30px
+}
+
+.side-label {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: #91a4bb;
+    padding: 0 10px
+}
+
+.side-nav {
+    display: grid;
+    gap: 5px
+}
+
+.side-nav a,
+.logout {
+    padding: 11px;
+    border-radius: 8px;
+    color: #dce5ef;
+    font-size: 13px
+}
+
+.side-nav a:hover,
+.side-nav a.active {
+    background: #ffffff20;
+    color: white
+}
+
+.logout {
+    margin-top: auto;
+    background: transparent;
+    border: 0;
+    text-align: left;
+    cursor: pointer;
+    color: #ffc6bd
+}
+
+.main {
+    min-width: 0
+}
+
+.topbar {
+    height: 68px;
+    background: white;
+    border-bottom: 1px solid #e5e9ee;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 28px
+}
+
+.topbar h2 {
+    font-size: 16px;
+    color: #172b4d
+}
+
+.content {
+    padding: 28px;
+    max-width: 1400px;
+    margin: auto
+}
+
+.heading h1 {
+    margin: 0;
+    color: #172b4d;
+    font-size: 27px
+}
+
+.heading p,
+.muted {
+    color: #718096;
+    font-size: 13px
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 13px;
+    margin: 22px 0
+}
+
+.stat,
+.panel,
+.module {
+    background: white;
+    border: 1px solid #e5e9ee;
+    border-radius: 11px;
+    padding: 18px
+}
+
+.stat small {
+    color: #718096
+}
+
+.stat strong {
+    display: block;
+    color: #172b4d;
+    font-size: 28px;
+    margin: 5px 0
+}
+
+.stat span {
+    font-size: 11px;
+    color: #329b91
+}
+
+.columns {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 14px
+}
+
+.panel h3,
+.module h3 {
+    color: #172b4d;
+    margin: 0 0 14px
+}
+
+.quick {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 9px
+}
+
+.quick a {
+    padding: 13px;
+    background: #f3f6f7;
+    border-radius: 8px;
+    color: #172b4d;
+    font-size: 13px;
+    font-weight: bold
+}
+
+.module {
+    margin-bottom: 16px
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px
+}
+
+.field-label {
+    margin: 0 0 5px
+}
+
+.actions,
+.toolbar {
+    display: flex;
+    gap: 9px;
+    flex-wrap: wrap;
+    margin-top: 14px
+}
+
+.secondary,
+.danger {
+    border: 0;
+    border-radius: 8px;
+    padding: 11px 14px;
+    cursor: pointer;
+    font-weight: bold
+}
+
+.secondary {
+    background: #edf1f4;
+    color: #172b4d
+}
+
+.danger {
+    background: #fff0ed;
+    color: #bd4c42
+}
+
+.table-wrap {
+    overflow: auto;
+    background: white;
+    border: 1px solid #e5e9ee;
+    border-radius: 10px
+}
+
+.data {
+    border-collapse: collapse;
+    width: 100%;
+    min-width: 600px
+}
+
+.data th,
+.data td {
+    text-align: left;
+    padding: 12px;
+    border-bottom: 1px solid #e5e9ee;
+    font-size: 12px
+}
+
+.data th {
+    background: #f7f8f9;
+    color: #718096
+}
+
+.notice {
+    background: #eef6f4;
+    color: #287b70;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    margin-top: 12px
+}
+
+@media(max-width:900px) {
+    .app {
+        grid-template-columns: 190px 1fr
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr)
+    }
+}
+
+@media(max-width:650px) {
+    .app {
+        display: block
+    }
+
+    .sidebar {
+        padding: 12px
+    }
+
+    .sidebar .brand {
+        margin: 4px 8px 10px
+    }
+
+    .side-label {
+        display: none
+    }
+
+    .side-nav {
+        display: flex;
+        overflow: auto
+    }
+
+    .side-nav a {
+        white-space: nowrap
+    }
+
+    .logout {
+        display: none
+    }
+
+    .topbar {
+        padding: 0 15px
+    }
+
+    .content {
+        padding: 16px
+    }
+
+    .columns {
+        grid-template-columns: 1fr
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr
+    }
+
+    .stats {
+        gap: 8px
+    }
+
+    .stat {
+        padding: 12px
+    }
+
+    .stat strong {
+        font-size: 23px
+    }
+}
